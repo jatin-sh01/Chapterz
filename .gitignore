@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Build / output
+dist/
+build/
+coverage/
+.nyc_output/
+
+# Environment files (keep example)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Misc
+.prettiercache
+*.sqlite
+*.sqlite3
+/uploads/
